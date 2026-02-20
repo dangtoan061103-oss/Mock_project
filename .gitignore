@@ -1,0 +1,21 @@
+cat <<EOF > .gitignore
+# Bỏ qua thư mục build
+build/
+bin/
+obj/
+out/
+
+# Bỏ qua các file rác của VS Code và OS
+.vscode/
+.DS_Store
+*.user
+
+# # Bỏ qua các file tạm của Qt và CMake
+*_autogen/
+CMakeFiles/
+CMakeCache.txt
+CMakeLists.txt.user
+cmake_install.cmake
+Makefile
+*.pkg.tar.zst
+EOF

@@ -1,0 +1,14 @@
+
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/">
+        <file>views/HeaderBar.qml</file>
+        <file>views/HistoryView.qml</file>
+        <file>views/MarqueeText.qml</file>
+        <file>views/PlayerView.qml</file>
+        <file>views/PlaylistView.qml</file>
+        <file>views/SideBar.qml</file>
+        <file>views/ToolsView.qml</file>
+        <file>views/UI_MusicPlayer.qml</file>
+    </qresource>
+</RCC>
